@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Abhay!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="intro-screen">
+        <div class="candle-container">
+            <div class="wrapper">
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h2 id="instruction-text">Make a wish...</h2>
+            <div class="timer" id="timer">5</div>
+            <p class="sub-text">Blow out the candle when the timer hits 0!</p>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        
+        <div class="particles-container">
+            <div class="particle p1"></div><div class="particle p2"></div>
+            <div class="particle p3"></div><div class="particle p4"></div>
+            <div class="particle p5"></div><div class="particle p6"></div>
+        </div>
+
+        <header>
+            <h1>Happy Birthday Abhayyy 🌿</h1>
+        </header>
+
+        <div class="marquee-container">
+            <div class="marquee-text">
+                Happy Birthday Abhay! 💚 You are my favorite human 🌿 I love your smile 🍃 You make my world brighter 🐢 Best Boyfriend Ever 🍏
+            </div>
+        </div>
+
+        <div class="container">
+            
+            <div class="card note-area">
+                <h2>To My Favorite Person,</h2>
+                <p>
+                    From being my friend, best friend and finally my boyfriend... 👫❤️ we have seen every phase of each other bhai. Iskei ilawa mujhe mila tera unlimited support, tera unlimited pyaar, unlimited reassurances and boht sarriiii khushiyan 🥺💖. 
+                    Aaj tera bday hai aur mein bs chhati hu tu aaj apna din poora enjoy kree sab kuch bhool bhula kei 🎂🎉. Itna kar skta na bhai tu mere liye?? 🥺👉👈
+                    <br><br>
+                    You are one of the best person I can ever have bhai maa ksm 🧿✨, thoda pgl sa hai but bhai ab jaisa bhi hai, hai toh tu mera hi na... 🤪👻 Mera ABHU ❤️🌍.
+                    <br><br>
+                    Nobody can ever take your place Abhay. You do hold a very special and a sacred place in my heart baby... 🫀✨ I LOVE YOU ABHAY 💘♾️
+                </p>
+            </div>
+
+            <div class="photo-grid">
+                <div class="photo-card animate-on-scroll">
+                    <img src="date.jpeg" alt="Cute memory">
+                    <p class="caption">Our first date 💚</p>
+                </div>
+
+                <div class="photo-card animate-on-scroll" style="transition-delay: 0.2s">
+                    <img src="abhay.jpeg" alt="Cute memory">
+                    <p class="caption">My favorite photo</p>
+                </div>
+
+                <div class="photo-card animate-on-scroll" style="transition-delay: 0.4s">
+                    <img src="badass.jpeg" alt="Cute memory">
+                    <p class="caption">Just cutee...</p>
+                </div>
+            </div>
+
+            <div class="button-container animate-on-scroll">
+                <button id="to-video-btn" class="cute-btn">Click for a Surprise ✨</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="video-section" class="hidden">
+        <div class="decoration d1">💚</div><div class="decoration d2">🌿</div>
+        <div class="decoration d3">🌸</div><div class="decoration d4">💚</div>
+        <div class="decoration d5">🌼</div><div class="decoration d6">🍃</div>
+
+        <div class="video-container">
+            <h1>A Special Video For You 🎥</h1>
+            
+            <div class="video-wrapper">
+                <video controls width="100%">
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <p class="love-note">
+                I made this just for you...<br>
+                Happy Birthday Abhay! 💚
+            </p>
+
+            <div class="jar-wrapper">
+                <h3>Tap the jar... 🍯</h3>
+                <div id="glass-jar" class="glass-jar">
+                    <div class="lid"></div>
+                    <div class="jar-body">
+                        <div class="chit c1"></div><div class="chit c2"></div>
+                        <div class="chit c3"></div><div class="chit c4"></div>
+                        <div class="chit c5"></div><div class="chit c6"></div>
+                    </div>
+                </div>
+            </div>
+            <button id="back-to-main" class="back-link">← Back to Letter</button>
+        </div>
+    </div>
+
+    <div id="note-modal" class="hidden">
+        <div class="modal-content">
+            <span id="close-modal">&times;</span>
+            <div class="paper-note">
+                <p id="note-text">Your message goes here...</p>
+                <div class="heart-stamp">💚</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
